@@ -1,26 +1,68 @@
-# Gestion des étudiants — Windows Forms
-Projet pédagogique BTS DAI : application Windows en C# (.NET 8), MySQL/MariaDB et MySqlConnector. Version graphique de l'application console, avec la même base de données et les mêmes données.
+# Application de gestion des étudiants
 
-## Lancer sous Windows
-1. Démarrer MySQL dans XAMPP. Si nécessaire, démarrer Apache puis ouvrir http://localhost/phpmyadmin et importer `schema.sql`. Ne pas recréer une base déjà existante : ce script est non destructif.
-2. Extraire le ZIP. Dans VS Code : File > Open Folder > gestion-etudiants-gui.
-3. Terminal > New Terminal, exécuter `dotnet restore` puis `dotnet run`.
-4. Pour une configuration MySQL différente, définir la variable d'environnement `STUDENTS_DB` (ne jamais publier un mot de passe). La configuration par défaut est locale, port 3306, utilisateur root sans mot de passe (XAMPP de développement uniquement).
+## Présentation
 
-## Fonctions
-- Ajouter un étudiant, afficher la liste, rechercher par nom/email/filière.
-- Cliquer sur une ligne pour modifier ou supprimer ; confirmation avant suppression.
-- Nouveau : réinitialiser le formulaire. Actualiser : réafficher toutes les données.
-- Validation des champs et requêtes SQL paramétrées.
+Projet pédagogique réalisé dans le cadre de
+ma formation BTS Développement d'Applications
+Informatiques (DAI), avec assistance IA.
 
-## Fichiers
-- Program.cs : démarrage de l'application.
-- MainForm.cs : interface et événements des boutons.
-- EtudiantRepository.cs : accès aux données (CRUD).
-- GestionGraphique.csproj : dépendances et configuration.
-- schema.sql : structure SQL compatible avec la version console.
+Application desktop permettant de gérer les
+étudiants à travers une interface graphique
+connectée à une base de données MySQL.
 
-## Test avant publication
-Créer un étudiant fictif avec un email exemple, vérifier la liste, modifier la filière, rechercher le nom, puis supprimer. Fermer et relancer pour vérifier la persistance des données restantes. Ne pas publier de données personnelles réelles ni de secrets.
+## Aperçu de l'application
 
-Projet modèle fourni avec assistance IA, à tester, comprendre et personnaliser avant présentation. Le code n'a pas été compilé ou exécuté sous Windows lors de sa préparation.
+![Interface graphique](screenshot.png.png)
+
+## Fonctionnalités
+
+- Ajouter un étudiant
+- Modifier les informations
+- Supprimer un étudiant
+- Rechercher par nom, email ou filière
+- Afficher la liste des étudiants
+- Enregistrer les données dans MySQL
+
+## Technologies utilisées
+
+- C#
+- .NET 8
+- Windows Forms
+- MySQL
+- SQL
+- MySqlConnector
+- Visual Studio Code
+- XAMPP
+
+## Installation
+
+1. Installer .NET 8 SDK et XAMPP.
+2. Démarrer Apache et MySQL.
+3. Importer schema.sql dans phpMyAdmin.
+4. Ouvrir le projet dans Visual Studio Code.
+5. Exécuter les commandes suivantes :
+
+    dotnet restore
+    dotnet run
+
+Pour une configuration MySQL personnalisée,
+utiliser la variable d'environnement STUDENTS_DB.
+Ne jamais publier de mot de passe personnel.
+
+## Compétences travaillées
+
+- Programmation orientée objet
+- Développement d'interfaces graphiques
+- Gestion de bases de données
+- Opérations CRUD
+- Tests fonctionnels
+- Publication de code sur GitHub
+
+## Auteur
+
+Mohammed Taik Laissaoui
+Étudiant en deuxième année BTS DAI
+Meknès, Maroc
+
+Recherche de stage en développement
+informatique - Été 2027 - France.
